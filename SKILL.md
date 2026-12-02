@@ -9,7 +9,7 @@ Make the interface feel like one product while keeping it usable, accessible, an
 
 ## Scope and boundaries
 
-Use this blueprint for product UI and interaction decisions: hierarchy, layout, responsive states, typography, color and contrast, spacing, components, content states, feedback, forms, navigation, motion, and accessibility. It complements [Codebase Blueprint](https://github.com/happycloudwtf/codebase-blueprint) for file and architecture placement, [Feature Blueprint](https://github.com/happycloudwtf/feature-blueprint) for feature behavior, [Product Structure Blueprint](https://github.com/happycloudwtf/product-structure-blueprint) for product information architecture, and [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint) for docs.
+Use this blueprint for product UI and interaction decisions: hierarchy, layout, responsive states, typography, color and contrast, spacing, components, content states, feedback, forms, navigation, motion, and accessibility. It complements [Codebase Blueprint](https://github.com/happycloudwtf/codebase-blueprint) for file and architecture placement, [Feature Blueprint](https://github.com/happycloudwtf/feature-blueprint) for feature behavior, [Product Structure Blueprint](https://github.com/happycloudwtf/product-structure-blueprint) for what equivalent product entities share and how they vary, and [Documentation Blueprint](https://github.com/happycloudwtf/documentation-blueprint) for docs.
 
 Do not invent a complete design system for a one-off change. Do not replace product research with taste, copy a reference system blindly, or claim accessibility from color choices alone. Do not make broad visual changes without checking existing screens and user impact.
 
