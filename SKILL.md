@@ -13,6 +13,8 @@ Use this blueprint for product UI and interaction decisions: hierarchy, layout, 
 
 Do not invent a complete design system for a one-off change. Do not replace product research with taste, copy a reference system blindly, or claim accessibility from color choices alone. Do not make broad visual changes without checking existing screens and user impact.
 
+Read the project's authoritative `DESIGN.md` or equivalent before applying UI rules. When a needed visual treatment is missing, conflicting, or intentionally being changed, use [Design Direction Blueprint](https://github.com/happycloudwtf/design-direction-blueprint/blob/main/SKILL.md) for the user decision. If it is not installed, ask directly rather than guessing. Keep implementation screenshots as verification evidence, not automatic design rules.
+
 ## Operating workflow
 
 ### 1. Establish the product contract
